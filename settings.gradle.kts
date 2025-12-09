@@ -1,14 +1,12 @@
+// settings.gradle.kts (Project Settings)
+
 pluginManagement {
     repositories {
-        google {
-            content {
-                includeGroupByRegex("com\\.android.*")
-                includeGroupByRegex("com\\.google.*")
-                includeGroupByRegex("androidx.*")
-            }
-        }
+        google()
         mavenCentral()
         gradlePluginPortal()
+
+        maven("https://plugins.gradle.org/m2/")
     }
 }
 dependencyResolutionManagement {
@@ -19,6 +17,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AppPanaderia"
+rootProject.name = "App_Panaderia"
 include(":app")
- 
