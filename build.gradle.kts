@@ -14,8 +14,6 @@ plugins {
     // En Kotlin 1.x, la versión del compilador Compose se define en el módulo con 'composeOptions'.
     // id("org.jetbrains.kotlin.plugin.compose") ya no debe estar aquí.
 
-    // Mantener el plugin de Google Services
-    id("com.google.gms.google-services") version "4.4.2" apply false
 }
 
 tasks.register<Delete>("clean") {

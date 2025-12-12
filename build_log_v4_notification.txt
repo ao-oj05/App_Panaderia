@@ -1,0 +1,84 @@
+> Task :clean
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:checkDebugAarMetadata
+> Task :app:processDebugNavigationResources
+> Task :app:compileDebugNavigationResources
+> Task :app:generateDebugResValues
+> Task :app:processDebugGoogleServices
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:mergeDebugShaders
+> Task :app:javaPreCompileDebug
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJniLibFolders
+> Task :app:validateSigningDebug
+> Task :app:mergeDebugNativeLibs
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugManifestForPackage
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeLibDexDebug
+> Task :app:processDebugResources
+> Task :app:kspDebugKotlin
+> Task :app:mergeExtDexDebug
+
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/data/firebase/FirebaseProductService.kt:15:29 Parameter 'product' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/data/firebase/FirebaseProductService.kt:19:31 Parameter 'productId' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/data/firebase/FirebaseTicketService.kt:11:28 Parameter 'ticket' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/data/firebase/FirebaseTicketService.kt:15:36 Parameter 'ticketId' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/data/firebase/FirebaseTicketService.kt:15:52 Parameter 'status' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/data/repository/AppRepository.kt:91:40 Parameter 'id' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/baker/BakerRootScreen.kt:27:79 'List: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.List
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/client/CartScreen.kt:151:17 'Divider(Modifier = ..., Dp = ..., Color = ...): Unit' is deprecated. Renamed to HorizontalDivider
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/client/CartScreen.kt:185:21 'Divider(Modifier = ..., Dp = ..., Color = ...): Unit' is deprecated. Renamed to HorizontalDivider
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/client/ClientHomeScreen.kt:77:36 'Logout: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Logout
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/dashboard/DashboardScreen.kt:32:5 Parameter 'navController' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/dashboard/DashboardScreen.kt:33:5 Parameter 'viewModel' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/dashboard/DashboardScreen.kt:117:48 'Logout: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Logout
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/productos/EditarProductoScreen.kt:173:45 'menuAnchor(): Modifier' is deprecated. Use overload that takes MenuAnchorType and enabled parameters
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/productos/ProductosScreen.kt:34:5 Parameter 'navController' is never used
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/productos/ProductosScreen.kt:87:21 'Divider(Modifier = ..., Dp = ..., Color = ...): Unit' is deprecated. Renamed to HorizontalDivider
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/tickets/TicketDetailScreen.kt:87:62 'constructor Locale(String!, String!)' is deprecated. Deprecated in Java
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/tickets/TicketDetailScreen.kt:123:13 'Divider(Modifier = ..., Dp = ..., Color = ...): Unit' is deprecated. Renamed to HorizontalDivider
+w: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/app/src/main/java/com/example/apppanaderia/views/tickets/TicketsScreen.kt:126:62 'constructor Locale(String!, String!)' is deprecated. Deprecated in Java
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+[Incubating] Problems report is available at: file:///C:/Users/Jacqueline/AndroidStudioProjects/App_Panaderia/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 27s
+43 actionable tasks: 43 executed

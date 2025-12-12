@@ -11,4 +11,13 @@ sealed class Routes(val route: String) {
     object TicketDetail : Routes("ticket_detail/{ticketId}") {
         fun createRoute(id: Long) = "ticket_detail/$id"
     }
+
+    // Auth Routes
+    object Login : Routes("login")
+    object Register : Routes("register")
+
+    // Role Routes
+    object ClientHome : Routes("client_home")
+    object BakerHome : Routes("baker_home")
+    object BakerOrders : Routes("baker_orders") // 🟢 Nueva ruta para gestión de pedidos
 }

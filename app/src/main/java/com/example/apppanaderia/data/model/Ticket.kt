@@ -1,19 +1,14 @@
 package com.example.apppanaderia.data.model
 
-import androidx.room.Entity
-import androidx.room.PrimaryKey
-import androidx.room.TypeConverters
-import com.example.apppanaderia.data.database.Converters
+import java.util.Date
 
-@Entity(tableName = "tickets")
-@TypeConverters(Converters::class)
 data class Ticket(
-    @PrimaryKey(autoGenerate = true) val id: Long = 0L,
-    val ticketNumber: Int = 0,
-    val clientId: String = "",
+    val id: Long = 0,
+    // 🟢 Propiedad necesaria para mostrar el nombre del cliente en TicketsScreen
     val clientName: String = "",
-    val items: List<TicketItem> = emptyList(),
     val total: Double = 0.0,
-    val status: String = "pending", // "pending" | "paid"
-    val createdAt: Long = System.currentTimeMillis()
+    val productCount: Int = 0,
+    val status: String = "pending", // "pending" or "paid"
+    val createdAt: Long = Date().time
+    // Nota: Los ítems del ticket (TicketItem) se suelen guardar en otra tabla (uno a muchos)
 )

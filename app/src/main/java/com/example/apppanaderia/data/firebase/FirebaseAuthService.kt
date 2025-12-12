@@ -1,9 +1,0 @@
-package com.example.apppanaderia.data.firebase
-
-
-class FirebaseAuthService {
-    // Ejemplos:
-    // suspend fun signIn(email: String, password: String): Result<User> = ...
-    // suspend fun signUp(email: String, password: String, username: String, userType: String): Result<User> = ...
-    // fun getCurrentUserToken(): Flow<String?> = ...
-}
